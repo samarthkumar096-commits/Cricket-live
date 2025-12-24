@@ -1,0 +1,5 @@
+{
+  "name": "CricLive Pro",
+  "description": "Real-time cricket scores with ball-by-ball updates, wallet system, and admin controls. Optimized for mobile experience.",
+  "requestFramePermissions": []
+}
